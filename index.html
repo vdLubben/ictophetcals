@@ -656,26 +656,85 @@
       color: #FFFFFF;
     }
 
-    /* Slide 5 — Afbeeldingskader Richtlijnen HIJN */
-    .guideline-visual-card {
-      background: var(--surface);
+    /* Slide 5 — Haarscherpe weergave van HIJN-schema (vector/HTML) */
+    .hijn-sheet {
+      background: #FFFFFF;
       border: 1.5px solid var(--border-subtle);
       border-radius: var(--radius-lg);
-      padding: clamp(14px, 2vw, 24px);
+      padding: clamp(24px, 3vw, 36px);
       box-shadow: var(--shadow-elevated);
-      display: flex;
-      align-items: center;
-      justify-content: center;
     }
 
-    .guideline-visual-img {
-      display: block;
-      max-width: 100%;
-      max-height: calc(100vh - 260px);
-      width: auto;
-      height: auto;
-      object-fit: contain;
-      border-radius: var(--radius-sm);
+    .hijn-sheet-header {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: clamp(18px, 2.4vw, 26px);
+    }
+
+    .hijn-sheet-num {
+      font-family: var(--font-sans);
+      font-size: clamp(1.25rem, 1.8vw, 1.55rem);
+      font-weight: 700;
+      color: #D94126;
+      letter-spacing: 0.02em;
+    }
+
+    .hijn-sheet-title {
+      font-family: var(--font-sans);
+      font-size: clamp(1.35rem, 2.1vw, 1.75rem);
+      font-weight: 700;
+      color: #1E132F;
+      line-height: 1.2;
+    }
+
+    .hijn-sheet-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: clamp(16px, 2vw, 22px);
+    }
+
+    .hijn-block {
+      padding: clamp(18px, 2.2vw, 24px) clamp(20px, 2.4vw, 26px);
+      border-left: 4px solid #1C3D6E;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+
+    .hijn-block.blue {
+      background: #F1F4F8;
+      border-left-color: #1C3D6E;
+    }
+
+    .hijn-block.purple {
+      background: #F6F1F7;
+      border-left-color: #6B2D6C;
+    }
+
+    .hijn-block.orange {
+      background: #FDF4EF;
+      border-left-color: #E88B5A;
+    }
+
+    .hijn-block.red {
+      background: #FDF1F0;
+      border-left-color: #D93B2B;
+    }
+
+    .hijn-block h3 {
+      font-family: var(--font-sans);
+      font-size: clamp(1.08rem, 1.35vw, 1.22rem);
+      font-weight: 700;
+      color: #1E132F;
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+
+    .hijn-block p {
+      font-family: var(--font-sans);
+      font-size: clamp(0.9rem, 1.05vw, 0.98rem);
+      line-height: 1.58;
+      color: #2B2438;
+      font-weight: 400;
     }
 
     .card-num {
@@ -1688,7 +1747,8 @@
       .steps-grid {
         grid-template-columns: 1fr;
       }
-      .cards-grid-4 {
+      .cards-grid-4,
+      .hijn-sheet-grid {
         grid-template-columns: 1fr;
       }
       .overview-grid {
@@ -1967,12 +2027,41 @@
           <h2>Richtlijnen HIJN Scholengroep 2026</h2>
         </div>
 
-        <div class="guideline-visual-card">
-          <img
-            class="guideline-visual-img"
-            src="Onderwijs vormgeven HIJN.png"
-            alt="Onderwijs vormgeven — Richtlijnen HIJN Scholengroep"
-          />
+        <div class="hijn-sheet">
+          <div class="hijn-sheet-header">
+            <span class="hijn-sheet-num">02</span>
+            <div class="hijn-sheet-title">Onderwijs vormgeven in een wereld met GenAI</div>
+          </div>
+
+          <div class="hijn-sheet-grid">
+            <div class="hijn-block blue">
+              <h3>Ontwerp vanuit het leerdoel</h3>
+              <p>
+                Bedenk bij opdrachten en huiswerk wat het leerdoel is en hoe je dat zichtbaar maakt &mdash; ook als GenAI beschikbaar is. Besteed je energie aan het ontwerp, niet aan discussies over authenticiteit achteraf. Het afwegingskader biedt hiervoor een denkstructuur.
+              </p>
+            </div>
+
+            <div class="hijn-block purple">
+              <h3>Maak AI kritisch bespreekbaar</h3>
+              <p>
+                Leerlingen zijn be&iuml;nvloedbaar. GenAI is ontworpen om te bevestigen en vast te houden, niet om uit te dagen of de waarheid te vertellen. Bespreek dit in je les: wat doet AI met je denken, wanneer helpt het en wanneer staat het je in de weg? De kerndoelen digitale geletterdheid (SLO) vragen hier expliciet om.
+              </p>
+            </div>
+
+            <div class="hijn-block orange">
+              <h3>Beoordeel wat je kunt waarnemen</h3>
+              <p>
+                Bij werk dat je wilt beoordelen: richt het zo in dat het leerdoel zichtbaar wordt ongeacht GenAI. Onbekend materiaal ter plekke, mondeling erbij, tussenproducten in de les, of de les zelf als toetsmoment.
+              </p>
+            </div>
+
+            <div class="hijn-block red">
+              <h3>GenAI is een realiteit &mdash; geen vijand</h3>
+              <p>
+                GenAI is beschikbaar voor leerlingen, altijd en overal. Ontwerp vanuit die realiteit. AI-output kan ook leerstof zijn: laat leerlingen output analyseren op fouten, bias en betrouwbaarheid.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
